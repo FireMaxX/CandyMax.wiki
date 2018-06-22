@@ -1,6 +1,5 @@
 Welcome to the CandyMax wiki!
 This is a very simple DIY Candy_Crush Android Game. 
-![](https://github.com/FireMaxX/CandyMax/blob/master/20180621221051.jpg)
 
 All you need to do is choose a fruit and drag it to any of the for directions to swap. 
 
