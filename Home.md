@@ -1,6 +1,6 @@
 Welcome to the CandyMax wiki!
 This is a very simple DIY Candy_Crush Android Game. 
-
+![](https://github.com/FireMaxX/CandyMax/blob/master/20180621221051.jpg?raw=true)
 All you need to do is choose a fruit and drag it to any of the for directions to swap. 
 
 No matter how far you drag, my app will only swap it with the first adjacent fruit in that direction. For example, in the screenshot of Start, no matter you drag that apple to the watermelon or the kiwi, it will only swap with the first watermelon. 
